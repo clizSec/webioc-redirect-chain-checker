@@ -6,7 +6,11 @@
 
 ![WebIOC showing a three step redirect chain](webioc.png)
 
-## What it records
+## Why
+
+A suspicious link often passes through several addresses before it shows the real page. WebIOC records every step it sees and collects the evidence in one place, so you can check it, export it or add it to a ticket.
+
+## What it does
 
 - Redirect chain: HTTP redirects, meta refresh, JavaScript navigation and HSTS upgrades
 - Request and response headers, page source and the rendered page
@@ -16,14 +20,24 @@
 
 ## How to use it
 
-- Capture This Page records the tab you are on
-- Open a URL loads a link and records every step from the first request
+1. Install WebIOC, then click its icon to open it
+2. Press Capture This Page for the tab you are on, or use Open a URL to record a link from its first request
+3. Check the redirects and indicators, then export what you need
 
-## Good to know
+WebIOC opens the real page in your browser. Use an isolated machine or profile for dangerous links, and only investigate what you are allowed to.
 
-- WebIOC opens the real page in your browser. Use an isolated machine or profile for dangerous links, and only investigate what you are allowed to
-- It records only when you start a capture
-- Captures stay in your browser until you delete them. [Privacy policy](https://www.clizsec.com/en/webioc/privacy)
+## Requirements
+
+- Google Chrome
+- Access to the sites you open, so it can read the headers, redirects and source of the pages you capture
+
+## Privacy
+
+- Runs in your browser. No account, no API keys and no analytics
+- It records only when you start a capture, not your everyday browsing
+- Captures stay in your browser until you delete them. They are never sent to the developer
+- A capture contacts the site you investigate. Lookup buttons such as VirusTotal open that site with the value you clicked
+- Read the full [privacy policy](https://www.clizsec.com/en/webioc/privacy)
 
 ## Questions and bugs
 
