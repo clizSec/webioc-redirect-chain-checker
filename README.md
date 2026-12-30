@@ -1,5 +1,7 @@
 # WebIOC: Redirect Chain Checker & IOC Extractor
 
+![WebIOC: Where does that link really go? Record the redirects and clues, right in Chrome.](banner.png)
+
 **A free Chrome extension that shows where a suspicious link really leads.** It records the redirect chain, headers, page source and indicators in your browser, and uploads nothing.
 
 [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/kecdebdfinlfcbobnklcihofifnhbcld) | [Website](https://www.clizsec.com/en/projects/webioc) | [Free browser tools for analysts](https://www.clizsec.com/en/tools)
